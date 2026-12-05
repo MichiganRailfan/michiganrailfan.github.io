@@ -17,7 +17,7 @@ Notes:
 
 This requires an SDR. See [this page](https://michiganrailfan.github.io/ptc-and-itcmon.html#what-is-an-sdr-which-one-should-i-buy) for info on that. 
 
-Step 1. Download ITCMon [here](github.com/katsojuna/itcmon).
+Step 1. Download ITCMon [here](https://www.github.com/katsojuna/itcmon).
 
 Step 2. UnZIP it.
 
