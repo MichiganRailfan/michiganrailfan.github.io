@@ -1,11 +1,15 @@
 title: Michigan Railfan
 description: Railroad guides, resources, and information
 
+url: "https://github.io"
+baseurl: ""
+
 markdown: kramdown
 theme: null
 
 plugins:
   - jekyll-toc
+  - jekyll-sitemap
 
 header_pages:
   - index.md
