@@ -6,7 +6,6 @@ theme: null
 
 plugins:
   - jekyll-toc
-  - jekyll-sitemap
 
 header_pages:
   - index.md
